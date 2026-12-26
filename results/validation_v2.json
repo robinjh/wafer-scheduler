@@ -1,0 +1,110 @@
+{
+  "scenario_count": 80,
+  "operations_checked": 36900,
+  "policies": {
+    "light": {
+      "FCFS": {
+        "makespan": 406.95,
+        "mean_flow": 37.188,
+        "mean_tardiness": 0.036,
+        "late_fraction": 0.016,
+        "throughput": 0.0625,
+        "paused_ticks": 0
+      },
+      "SPT": {
+        "makespan": 406.95,
+        "mean_flow": 37.184,
+        "mean_tardiness": 0.032,
+        "late_fraction": 0.014,
+        "throughput": 0.0625,
+        "paused_ticks": 0
+      },
+      "EDD": {
+        "makespan": 406.95,
+        "mean_flow": 37.18,
+        "mean_tardiness": 0.03,
+        "late_fraction": 0.012,
+        "throughput": 0.0625,
+        "paused_ticks": 0
+      }
+    },
+    "heavy": {
+      "FCFS": {
+        "makespan": 298.7,
+        "mean_flow": 129.6587,
+        "mean_tardiness": 77.1587,
+        "late_fraction": 0.8862,
+        "throughput": 0.1342,
+        "paused_ticks": 0
+      },
+      "SPT": {
+        "makespan": 289.65,
+        "mean_flow": 115.7512,
+        "mean_tardiness": 64.4062,
+        "late_fraction": 0.7675,
+        "throughput": 0.1385,
+        "paused_ticks": 0
+      },
+      "EDD": {
+        "makespan": 302.85,
+        "mean_flow": 124.92,
+        "mean_tardiness": 72.1112,
+        "late_fraction": 0.9025,
+        "throughput": 0.1323,
+        "paused_ticks": 0
+      }
+    },
+    "breakdown": {
+      "FCFS": {
+        "makespan": 312,
+        "mean_flow": 135.4338,
+        "mean_tardiness": 82.7175,
+        "late_fraction": 0.9125,
+        "throughput": 0.1284,
+        "paused_ticks": 40
+      },
+      "SPT": {
+        "makespan": 301.15,
+        "mean_flow": 121.1338,
+        "mean_tardiness": 69.625,
+        "late_fraction": 0.7987,
+        "throughput": 0.1331,
+        "paused_ticks": 47.5
+      },
+      "EDD": {
+        "makespan": 311.75,
+        "mean_flow": 129.6513,
+        "mean_tardiness": 76.8388,
+        "late_fraction": 0.9113,
+        "throughput": 0.1285,
+        "paused_ticks": 42.5
+      }
+    },
+    "max_lots": {
+      "FCFS": {
+        "makespan": 756.7,
+        "mean_flow": 360.497,
+        "mean_tardiness": 307.3715,
+        "late_fraction": 0.964,
+        "throughput": 0.1323,
+        "paused_ticks": 170
+      },
+      "SPT": {
+        "makespan": 736.4,
+        "mean_flow": 307.265,
+        "mean_tardiness": 255.0545,
+        "late_fraction": 0.8735,
+        "throughput": 0.136,
+        "paused_ticks": 140
+      },
+      "EDD": {
+        "makespan": 756.9,
+        "mean_flow": 352.124,
+        "mean_tardiness": 298.9405,
+        "late_fraction": 0.9655,
+        "throughput": 0.1322,
+        "paused_ticks": 170
+      }
+    }
+  }
+}

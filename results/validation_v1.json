@@ -1,0 +1,18 @@
+{
+  "FIFO": {
+    "completed": 12,
+    "makespan_ticks": 106,
+    "mean_flow_ticks": 51.25,
+    "throughput_lots_per_tick": 0.1132,
+    "paused_ticks": 20,
+    "operations_checked": 36
+  },
+  "SNO": {
+    "completed": 12,
+    "makespan_ticks": 104,
+    "mean_flow_ticks": 49.92,
+    "throughput_lots_per_tick": 0.1154,
+    "paused_ticks": 20,
+    "operations_checked": 36
+  }
+}
