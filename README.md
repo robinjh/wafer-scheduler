@@ -30,7 +30,7 @@ On Windows with a Visual Studio generator, the executable path is `build/Debug/s
 python tests/validate_v2.py --exe build/Debug/simulator_v2.exe --baseline results/validation_v2.json
 ```
 
-The validator accepts `--output path.json` to save fresh aggregates without overwriting the checked-in baseline by default. The initial fixed-scenario simulator is also built and checked by CTest. An optional GitHub Actions workflow runs the same CMake/CTest pipeline on Ubuntu and Windows when commits are pushed; no self-hosted runner or secrets are required.
+The validator accepts `--output path.json` to save fresh aggregates without overwriting the checked-in baseline by default. The initial fixed-scenario simulator is also built and checked by CTest. An archived workflow template in `docs/` illustrates the same CMake/CTest pipeline on Ubuntu and Windows; it is not enabled. See [local verification](VERIFICATION.md) for the Windows checks actually performed.
 
 ## Model and policy
 
@@ -95,7 +95,7 @@ In these synthetic heavy cases, SPT had lower average flow and tardiness than FC
 
 The model omits batching, setups, transport, queue limits, re-entrant routes, tool qualifications, maintenance/repair distributions, wafer yield, actual time units, and real scheduling constraints. The outage is deterministic and limited to one tool; the simulation scans every tick and is not optimized for production-scale events. The same fictional generator and seeds make comparisons reproducible but do not establish real-world optimality or generalization. Future work could use a discrete-event simulator, multiple failure distributions, realistic but publicly licensed workload data, and additional policies or statistical intervals.
 
-The simulator source was initially drafted with Gemini and reviewed using a local language model; independent executable checks, not AI review alone, are the basis of the reported validation. This repository contains no prompts, private source materials, account/connection information, binaries, or raw model outputs. Licensing and public visibility are left for the project owner to decide.
+The simulator source was initially drafted with Gemini and reviewed using a local language model; independent executable checks, not AI review alone, are the basis of the reported validation. This repository contains no prompts, private source materials, account/connection information, binaries, or raw model outputs. This public portfolio snapshot does not grant an open-source license for the original code.
 
 
 ## Publication scope
